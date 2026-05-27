@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Celia Infants Montessori School — nurturing curiosity, independence, and joy in every child's earliest years." />
+  <title>Celia Infants Montessori School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=60" />
+  <link rel="prefetch" href="gallery.html" />
+  <link rel="prefetch" href="js/gallery.js?v=14" />
+  <link rel="prefetch" href="css/styles.css?v=60" />
+  <link rel="preload" as="image" href="images/hero.jpg?v=5" fetchpriority="high" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="site-header" id="header">
+    <div class="nav container">
+      <a href="index.html#home" class="logo" aria-label="Celia Infants Montessori School — Home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">
+          <span class="logo-name">Celia</span>
+          <span class="logo-tagline">Infants Montessori</span>
+        </span>
+      </a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <nav class="nav-drawer" id="navDrawer" aria-hidden="true">
+    <button type="button" class="nav-backdrop" id="navBackdrop" tabindex="-1" aria-label="Close menu"></button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html#home">Home</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="index.html#contact" class="nav-cta">Schedule a Visit</a></li>
+    </ul>
+  </nav>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home" aria-label="Welcome">
+      <div class="hero-bg has-image">
+        <img
+          class="hero-image"
+          src="images/hero.jpg?v=5"
+          alt="Children learning together at Celia Infants Montessori School"
+          width="1024"
+          height="559"
+          fetchpriority="high"
+          decoding="sync"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content container">
+        <h1 class="hero-brand">
+          <span class="hero-brand-name">Celia</span>
+          <span class="hero-brand-full">Infants Montessori School</span>
+        </h1>
+        <p class="hero-tagline">Where little minds bloom</p>
+        <div class="hero-actions reveal">
+          <a href="#contact" class="btn btn-primary">Begin Your Journey</a>
+          <a href="gallery.html" class="btn btn-ghost">View Gallery</a>
+        </div>
+      </div>
+      <a href="#home-showcase" class="hero-scroll" aria-label="Scroll to learn more">
+        <span>Explore</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- Home showcase photo -->
+    <section class="home-showcase" id="home-showcase" aria-label="Life at Celia Infants Montessori School">
+      <div class="home-showcase__wrap container">
+        <figure class="home-showcase__frame">
+          <img
+            class="home-showcase__image"
+            src="images/home-showcase.jpg?v=3"
+            alt="Children and teachers learning together in blue Celia Infants Montessori School uniforms"
+            width="1600"
+            height="900"
+            loading="eager"
+            decoding="async"
+          />
+          <figcaption class="home-showcase__caption">
+            <span class="home-showcase__label">Our community</span>
+            <span class="home-showcase__title">Learning, joy, and togetherness every day</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Dreams & confidence -->
+    <section class="dreams-feature" id="about" aria-labelledby="dreams-heading">
+      <div class="dreams-feature__inner container">
+        <div class="dreams-feature__panel">
+          <figure class="dreams-feature__media">
+            <img
+              class="dreams-feature__image"
+              src="images/dreams-confidence.jpg?v=2"
+              alt="A young girl in colorful traditional dress standing with confidence at Celia Infants Montessori School"
+              width="800"
+              height="1000"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <div class="dreams-feature__quote">
+            <h2 class="dreams-feature__title" id="dreams-heading">Where Dreams Wear Confidence</h2>
+            <p class="dreams-feature__text">
+              She stands with hope in her eyes and culture in her identity.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Culture portraits + gallery link -->
+    <section class="culture-duo" aria-labelledby="culture-duo-heading">
+      <div class="culture-duo__inner container">
+        <h2 id="culture-duo-heading" class="visually-hidden">Culture and identity at Celia</h2>
+        <div class="culture-duo__portraits">
+          <figure class="culture-duo__media">
+            <img
+              class="culture-duo__image"
+              src="images/culture-portrait-girl.jpg?v=2"
+              alt="Young girl in traditional dress standing with confidence outdoors"
+              width="800"
+              height="1000"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <figure class="culture-duo__media">
+            <img
+              class="culture-duo__image"
+              src="images/culture-portrait-boy.jpg?v=2"
+              alt="Young boy in traditional smock at the school playground"
+              width="800"
+              height="1000"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+        </div>
+        <a href="gallery.html#community" class="culture-duo__more">
+          <span class="culture-duo__more-label">Culture &amp; community</span>
+          <span class="culture-duo__more-title">See more</span>
+          <p class="culture-duo__more-text">View our culture &amp; community gallery</p>
+          <span class="culture-duo__more-arrow" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <section class="gallery-contact" id="contact" aria-labelledby="home-contact-title">
+      <div class="container gallery-contact__inner">
+        <div class="gallery-contact__call">
+          <span class="section-label">Contact us</span>
+          <h2 class="section-title" id="home-contact-title">Call the school proprietor directly</h2>
+          <p class="section-lead">
+            Speak with us right away for admissions and school information.
+          </p>
+          <a class="gallery-contact__phone" href="tel:0242358857" aria-label="Call 0242358857">
+            024 235 8857
+          </a>
+        </div>
+        <div class="gallery-contact__map" role="region" aria-label="School location map">
+          <h3>School location map</h3>
+          <p class="gallery-contact__pin-note">📍 Exact school pin shown at center</p>
+          <div class="gallery-contact__map-frame">
+            <iframe
+              title="Map showing Cape Coast near Hans Cottage Botel and Eamor Rest Stop"
+              src="https://www.google.com/maps?q=5.182071,-1.310920&z=14&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+          <a
+            class="gallery-contact__map-link"
+            href="https://maps.app.goo.gl/oVjNagEFJWy3uT449"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/233242358857?text=Hello%20Celia%20Infants%20Montessori%20School%2C%20please%20I%20would%20like%20to%20make%20an%20enquiry."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with Celia Infants Montessori School on WhatsApp"
+    title="Chat on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M19.11 17.31c-.27-.14-1.59-.78-1.84-.87-.25-.09-.43-.14-.61.14-.18.27-.7.87-.86 1.05-.16.18-.32.2-.59.07-.27-.14-1.15-.42-2.19-1.33-.81-.72-1.36-1.61-1.52-1.88-.16-.27-.02-.41.12-.54.12-.12.27-.32.41-.48.14-.16.18-.27.27-.46.09-.18.05-.34-.02-.48-.07-.14-.61-1.48-.84-2.03-.22-.53-.44-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27 0 1.34.98 2.64 1.11 2.82.14.18 1.91 2.92 4.63 4.09.65.28 1.16.45 1.55.58.65.21 1.24.18 1.71.11.52-.08 1.59-.65 1.82-1.28.23-.63.23-1.17.16-1.28-.07-.12-.25-.18-.52-.32z"/>
+      <path d="M16.02 3.2c-6.95 0-12.6 5.64-12.6 12.58 0 2.21.58 4.37 1.68 6.28L3 29l7.17-1.88a12.63 12.63 0 0 0 5.85 1.49h.01c6.94 0 12.59-5.64 12.59-12.58 0-3.36-1.31-6.52-3.68-8.9a12.5 12.5 0 0 0-8.92-3.93zm.01 23.3h-.01a10.5 10.5 0 0 1-5.36-1.48l-.38-.22-4.25 1.11 1.14-4.14-.25-.42a10.45 10.45 0 0 1-1.6-5.56c0-5.79 4.72-10.5 10.52-10.5 2.81 0 5.44 1.09 7.42 3.07a10.42 10.42 0 0 1 3.07 7.43c0 5.79-4.72 10.51-10.5 10.51z"/>
+    </svg>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html#home" class="logo">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-text">
+            <span class="logo-name">Celia</span>
+            <span class="logo-tagline">Infants Montessori School</span>
+          </span>
+        </a>
+        <p>Nurturing independence, respect, and a lifelong love of learning.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="index.html#contact">Schedule a Visit</a>
+      </nav>
+      <div class="footer-social" aria-label="Social media — coming soon">
+        <div class="social-item">
+          <span class="social-link social-link--facebook" title="Facebook — coming soon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            <span class="visually-hidden">Facebook</span>
+          </span>
+          <span class="social-soon">Soon</span>
+        </div>
+        <div class="social-item">
+          <span class="social-link social-link--instagram" title="Instagram — coming soon">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+            </svg>
+            <span class="visually-hidden">Instagram</span>
+          </span>
+          <span class="social-soon">Soon</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; <span id="year"></span> Celia Infants Montessori School. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/nav.js?v=1" defer></script>
+  <script src="js/perf.js?v=1" defer></script>
+  <script src="js/main.js?v=3" defer></script>
+</body>
+</html>
